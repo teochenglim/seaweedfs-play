@@ -1,0 +1,14 @@
+# IMPORTANT: Before running helm upgrade, create the custom S3 secret:
+# See the command in readme.md
+
+filer:
+  s3:
+    enabled: true
+    enableAuth: true
+    existingConfigSecret: seaweedfs-s3-custom-config
+
+s3:
+  enabled: true
+  replicas: 1
+  enableAuth: true
+  existingConfigSecret: seaweedfs-s3-custom-config
